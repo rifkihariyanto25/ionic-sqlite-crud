@@ -20,8 +20,8 @@ An Ionic mobile app for managing a list of names stored locally on the device wi
 Prerequisites: a Node.js version compatible with Angular 10, the Ionic CLI, Cordova, and the Android SDK.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/CrudSqlite_Ionic.git
-cd CrudSqlite_Ionic
+git clone https://github.com/rifkihariyanto25/ionic-sqlite-crud.git
+cd ionic-sqlite-crud
 npm install
 ionic cordova run android
 ```
