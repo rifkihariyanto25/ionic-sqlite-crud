@@ -1,23 +1,23 @@
-# CRUD SQLite dengan Ionic
+# SQLite CRUD with Ionic
 
-Aplikasi mobile Ionic untuk mengelola daftar nama yang disimpan secara lokal pada perangkat dengan SQLite.
+An Ionic mobile app for managing a list of names stored locally on the device with SQLite.
 
-## Fitur
+## Features
 
-- Menambah, menampilkan, mengubah, dan menghapus nama
-- Penolakan nama yang sudah terdaftar
-- Aksi ubah dan hapus melalui gerakan geser pada daftar
+- Add, view, edit, and delete names
+- Rejection of names that already exist
+- Edit and delete actions through a swipe gesture on the list
 
-## Teknologi
+## Tech Stack
 
 - Ionic 5
 - Angular 10
 - Cordova Android 9
-- SQLite melalui `@ionic-native/sqlite`
+- SQLite through `@ionic-native/sqlite`
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: Node.js yang kompatibel dengan Angular 10, Ionic CLI, Cordova, dan Android SDK.
+Prerequisites: a Node.js version compatible with Angular 10, the Ionic CLI, Cordova, and the Android SDK.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/CrudSqlite_Ionic.git
@@ -26,6 +26,6 @@ npm install
 ionic cordova run android
 ```
 
-## Catatan
+## Notes
 
-- Plugin SQLite memerlukan perangkat atau emulator, sehingga fitur basis data tidak berjalan melalui `ionic serve` di peramban.
+- The SQLite plugin requires a device or emulator, so database features do not work with `ionic serve` in a browser.
